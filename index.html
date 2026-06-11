@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Weather Pro</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="background-blur"></div>
+
+<div class="app">
+
+    <div class="card">
+
+        <h1>☁️ Weather Pro</h1>
+
+        <div class="search-box">
+            <input
+                type="text"
+                id="cityInput"
+                placeholder="نام شهر را وارد کنید..."
+            >
+
+            <button id="searchBtn">
+                جستجو
+            </button>
+        </div>
+
+        <div id="loading" class="loading hidden">
+            در حال دریافت اطلاعات...
+        </div>
+
+        <div id="weatherBox" class="weather hidden">
+
+            <h2 id="cityName"></h2>
+
+            <img id="weatherIcon" src="" alt="">
+
+            <div id="temp" class="temp"></div>
+
+            <div id="description" class="description"></div>
+
+            <div class="details">
+
+                <div class="detail">
+                    <span>💧 رطوبت</span>
+                    <strong id="humidity"></strong>
+                </div>
+
+                <div class="detail">
+                    <span>🌬 باد</span>
+                    <strong id="wind"></strong>
+                </div>
+
+                <div class="detail">
+                    <span>🌡 احساس دما</span>
+                    <strong id="feelsLike"></strong>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div id="error" class="error hidden"></div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
