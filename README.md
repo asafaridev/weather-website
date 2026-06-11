@@ -13,7 +13,7 @@
 
 ## پیش‌نمایش
 
-لینک نسخه زنده: [https://asfsridev.github.io/weather-website](https://asfsridev.github.io/weather-website/)
+لینک نسخه زنده: [https://asafaridev.github.io/weather-website](https://asafaridev.github.io/weather-website/)
 
 ## تکنولوژی‌ها
 
